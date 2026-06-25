@@ -1,0 +1,39 @@
+{
+  "id": "67985",
+  "title": "[2027.2] 설연휴 아이랑 키즈유럽여행 남유럽편 조기모집 특가 379만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "설연휴 아이랑 키즈유럽여행 남유럽편",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "379만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67985/1.avif",
+      "webp": "trips/67985/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67985/2.avif",
+      "webp": "trips/67985/2.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/67985/8.avif",
+      "webp": "trips/67985/8.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/67985/11.avif",
+      "webp": "trips/67985/11.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67985",
+  "updatedAt": "2026-06-23"
+}

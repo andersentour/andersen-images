@@ -1,0 +1,29 @@
+{
+  "id": "69236",
+  "title": "[2027.7~8] 초등학생 일본/중국 캠프 조기모집 특가 159만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "초등학생 일본/중국 캠프",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202707,
+  "regularPrice": "",
+  "salePrice": "159만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69236/1.avif",
+      "webp": "trips/69236/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69236/2.avif",
+      "webp": "trips/69236/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69236",
+  "updatedAt": "2026-06-23"
+}

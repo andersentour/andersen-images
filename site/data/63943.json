@@ -1,0 +1,29 @@
+{
+  "id": "63943",
+  "title": "[2026.7] 꿈찾기 여대생 유럽커리어여행 조기모집 특가 459만원 (~6.25)",
+  "file": "6여",
+  "shortName": "꿈찾기 여대생 유럽커리어여행",
+  "category": "대학생여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "459만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1In77",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/63943/1.avif",
+      "webp": "trips/63943/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/63943/2.avif",
+      "webp": "trips/63943/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/63943",
+  "updatedAt": "2026-06-23"
+}

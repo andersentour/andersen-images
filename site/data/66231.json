@@ -1,0 +1,29 @@
+{
+  "id": "66231",
+  "title": "[2026.12/2027.1] 익스플로러남미 30일간의 남미일주 1549만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "익스플로러남미 30일간의 남미일주",
+  "category": "익스플로러여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2026년 겨울",
+  "sortKey": 202612,
+  "regularPrice": "",
+  "salePrice": "1549만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1Yqex",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66231/1.avif",
+      "webp": "trips/66231/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66231/2.avif",
+      "webp": "trips/66231/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66231",
+  "updatedAt": "2026-06-23"
+}

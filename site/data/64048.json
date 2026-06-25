@@ -1,0 +1,64 @@
+{
+  "id": "64048",
+  "title": "[2026.9~10] 추석 아이랑 키즈유럽여행 조기모집 특가 469만원 (~6.25)",
+  "file": "6가",
+  "shortName": "추석 아이랑 키즈유럽여행",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202609,
+  "regularPrice": "",
+  "salePrice": "469만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1RdIZ",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/64048/1.avif",
+      "webp": "trips/64048/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/64048/2.avif",
+      "webp": "trips/64048/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/64048/3.avif",
+      "webp": "trips/64048/3.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/64048/5.avif",
+      "webp": "trips/64048/5.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/64048/6.avif",
+      "webp": "trips/64048/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/64048/7.avif",
+      "webp": "trips/64048/7.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/64048/8.avif",
+      "webp": "trips/64048/8.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/64048/9.avif",
+      "webp": "trips/64048/9.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/64048/11.avif",
+      "webp": "trips/64048/11.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/64048",
+  "updatedAt": "2026-06-23"
+}

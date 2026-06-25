@@ -1,0 +1,29 @@
+{
+  "id": "68829",
+  "title": "[2027.1~2] 아이랑 키즈싱가포르여행 조기모집 특가 174만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "아이랑 키즈싱가포르여행",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "174만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68829/1.avif",
+      "webp": "trips/68829/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68829/2.avif",
+      "webp": "trips/68829/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68829",
+  "updatedAt": "2026-06-23"
+}

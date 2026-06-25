@@ -1,0 +1,29 @@
+{
+  "id": "62158",
+  "title": "[2026.8] 원위크유럽패키지 459만원 (~6.25)",
+  "file": "6여",
+  "shortName": "원위크유럽패키지",
+  "category": "원위크자유/패키지",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202608,
+  "regularPrice": "",
+  "salePrice": "459만원",
+  "deadline": "6.25",
+  "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScWpBzFtPNQkFSRXCa2B6TObEHcUCar-5KQVJZv7XCeQ1VEqw/viewform",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/62158/1.avif",
+      "webp": "trips/62158/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/62158/2.avif",
+      "webp": "trips/62158/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/62158",
+  "updatedAt": "2026-06-23"
+}

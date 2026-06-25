@@ -1,0 +1,39 @@
+{
+  "id": "69951",
+  "title": "[2027.2] 아이랑 키즈 캐나다여행 밴쿠버 스키여행 조기모집특가 509만원 (~6.19)",
+  "file": "6겨",
+  "shortName": "아이랑 키즈 캐나다여행 밴쿠버 스키여행",
+  "category": "키즈여행",
+  "status": "모집종료",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "509만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69951/1.avif",
+      "webp": "trips/69951/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69951/2.avif",
+      "webp": "trips/69951/2.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/69951/4.avif",
+      "webp": "trips/69951/4.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/69951/9.avif",
+      "webp": "trips/69951/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69951",
+  "updatedAt": "2026-06-23"
+}

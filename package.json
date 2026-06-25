@@ -1,0 +1,20 @@
+{
+  "name": "naver-cafe-post-updater",
+  "version": "1.0.0",
+  "private": true,
+  "description": "권한 있는 네이버 카페 게시글 수정 테스트 자동화",
+  "main": "update-naver-cafe.js",
+  "scripts": {
+    "install:browsers": "npx playwright install chromium",
+    "start": "node update-naver-cafe.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1073.0",
+    "dotenv": "^17.4.2",
+    "playwright": "^1.54.0",
+    "sharp": "^0.35.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.103.0"
+  }
+}

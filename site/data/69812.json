@@ -1,0 +1,29 @@
+{
+  "id": "69812",
+  "title": "[2026년 2학기] 청소년 수원과학탐방 선착순 모집 9.5만원",
+  "file": "국내",
+  "shortName": "청소년 수원과학탐방",
+  "category": "국내여행",
+  "status": "모집중",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "9.5만원",
+  "deadline": "",
+  "applyUrl": "https://m.site.naver.com/28ab9",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69812/1.avif",
+      "webp": "trips/69812/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69812/2.avif",
+      "webp": "trips/69812/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69812",
+  "updatedAt": "2026-06-23"
+}

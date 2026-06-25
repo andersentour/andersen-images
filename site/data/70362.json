@@ -1,0 +1,29 @@
+{
+  "id": "70362",
+  "title": "[2027.1] 아이랑 키즈 대만여행 런칭특가 149만원 (~6.19)",
+  "file": "아시아",
+  "shortName": "아이랑 키즈 대만여행",
+  "category": "아시아여행",
+  "status": "모집종료",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "149만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70362/1.avif",
+      "webp": "trips/70362/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70362/2.avif",
+      "webp": "trips/70362/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70362",
+  "updatedAt": "2026-06-23"
+}

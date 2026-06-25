@@ -1,0 +1,34 @@
+{
+  "id": "68830",
+  "title": "[2027.1] 프라임 가족홍콩/싱가포르여행 조기모집 특가 219만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "프라임 가족홍콩/싱가포르여행",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "219만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8WP",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68830/1.avif",
+      "webp": "trips/68830/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68830/2.avif",
+      "webp": "trips/68830/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/68830/3.avif",
+      "webp": "trips/68830/3.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68830",
+  "updatedAt": "2026-06-23"
+}

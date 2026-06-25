@@ -1,0 +1,49 @@
+{
+  "id": "66884",
+  "title": "[2027.7~8] 청소년 영국리더 조기모집 특가 399만원 (~6.25)",
+  "file": "7여",
+  "shortName": "청소년 영국리더",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202707,
+  "regularPrice": "",
+  "salePrice": "399만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66884/1.avif",
+      "webp": "trips/66884/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66884/2.avif",
+      "webp": "trips/66884/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/66884/3.avif",
+      "webp": "trips/66884/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/66884/4.avif",
+      "webp": "trips/66884/4.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/66884/6.avif",
+      "webp": "trips/66884/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/66884/7.avif",
+      "webp": "trips/66884/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66884",
+  "updatedAt": "2026-06-23"
+}

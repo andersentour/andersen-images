@@ -1,0 +1,29 @@
+{
+  "id": "65834",
+  "title": "[2026.8] 아이랑 키즈음악여행 조기모집 특가 539만원 (~6.25)",
+  "file": "6여",
+  "shortName": "아이랑 키즈음악여행",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202608,
+  "regularPrice": "",
+  "salePrice": "539만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1HbrO",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/65834/1.avif",
+      "webp": "trips/65834/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/65834/2.avif",
+      "webp": "trips/65834/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/65834",
+  "updatedAt": "2026-06-23"
+}

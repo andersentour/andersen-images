@@ -1,0 +1,59 @@
+{
+  "id": "69153",
+  "title": "[2027.9] 추석 가족유럽여행 조기모집특가 149만원 (~6.25)",
+  "file": "7가",
+  "shortName": "추석 가족유럽여행",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2027년 가을",
+  "sortKey": 202709,
+  "regularPrice": "",
+  "salePrice": "149만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/25jL3",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69153/1.avif",
+      "webp": "trips/69153/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69153/2.avif",
+      "webp": "trips/69153/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/69153/3.avif",
+      "webp": "trips/69153/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/69153/4.avif",
+      "webp": "trips/69153/4.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/69153/5.avif",
+      "webp": "trips/69153/5.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/69153/6.avif",
+      "webp": "trips/69153/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/69153/7.avif",
+      "webp": "trips/69153/7.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/69153/9.avif",
+      "webp": "trips/69153/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69153",
+  "updatedAt": "2026-06-23"
+}

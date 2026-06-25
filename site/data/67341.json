@@ -1,0 +1,39 @@
+{
+  "id": "67341",
+  "title": "[2027.2] 가족 유럽크루즈여행 조기모집 특가 499만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "가족 유럽크루즈여행",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "499만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8WP",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67341/1.avif",
+      "webp": "trips/67341/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67341/2.avif",
+      "webp": "trips/67341/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/67341/3.avif",
+      "webp": "trips/67341/3.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/67341/6.avif",
+      "webp": "trips/67341/6.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67341",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "69131",
+  "title": "[2027.9] 추석 아이랑 키즈유럽여행 슈퍼얼리버드 할인 379만원 (~6.25)",
+  "file": "7가",
+  "shortName": "추석 아이랑 키즈유럽여행",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2027년 가을",
+  "sortKey": 202709,
+  "regularPrice": "",
+  "salePrice": "379만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/25jLY",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69131/1.avif",
+      "webp": "trips/69131/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69131/2.avif",
+      "webp": "trips/69131/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/69131/3.avif",
+      "webp": "trips/69131/3.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/69131/6.avif",
+      "webp": "trips/69131/6.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/69131/11.avif",
+      "webp": "trips/69131/11.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69131",
+  "updatedAt": "2026-06-23"
+}

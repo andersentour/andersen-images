@@ -1,0 +1,44 @@
+{
+  "id": "69639",
+  "title": "[2027.5~6] 2030 유럽크루즈 지중해 4개국 조기모집특가 419만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "2030 유럽크루즈 지중해 4개국",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "봄",
+  "seasonLabel": "2027년 봄",
+  "sortKey": 202705,
+  "regularPrice": "",
+  "salePrice": "419만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/229bQ",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69639/1.avif",
+      "webp": "trips/69639/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69639/2.avif",
+      "webp": "trips/69639/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/69639/3.avif",
+      "webp": "trips/69639/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/69639/4.avif",
+      "webp": "trips/69639/4.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/69639/7.avif",
+      "webp": "trips/69639/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69639",
+  "updatedAt": "2026-06-23"
+}

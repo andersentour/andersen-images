@@ -1,0 +1,29 @@
+{
+  "id": "69811",
+  "title": "[2026년 2학기] 청소년 서울교육탐방 선착순 모집 7만원",
+  "file": "국내",
+  "shortName": "청소년 서울교육탐방",
+  "category": "국내여행",
+  "status": "모집중",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "7만원",
+  "deadline": "",
+  "applyUrl": "https://m.site.naver.com/28ab9",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69811/1.avif",
+      "webp": "trips/69811/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69811/2.avif",
+      "webp": "trips/69811/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69811",
+  "updatedAt": "2026-06-23"
+}

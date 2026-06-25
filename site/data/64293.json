@@ -1,0 +1,49 @@
+{
+  "id": "64293",
+  "title": "[2027.2] 꿈찾기 여대생 커리어여행 조기모집 특가 359만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "꿈찾기 여대생 커리어여행",
+  "category": "대학생여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "359만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8Wx",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/64293/1.avif",
+      "webp": "trips/64293/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/64293/2.avif",
+      "webp": "trips/64293/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/64293/3.avif",
+      "webp": "trips/64293/3.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/64293/5.avif",
+      "webp": "trips/64293/5.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/64293/7.avif",
+      "webp": "trips/64293/7.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/64293/9.avif",
+      "webp": "trips/64293/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/64293",
+  "updatedAt": "2026-06-23"
+}

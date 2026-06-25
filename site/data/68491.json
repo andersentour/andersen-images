@@ -1,0 +1,39 @@
+{
+  "id": "68491",
+  "title": "[2027.3~6] 매달출발 서양건축기행 조기모집 특가 309만원 (~6.25)",
+  "file": "7봄",
+  "shortName": "매달출발 서양건축기행",
+  "category": "자기계발여행",
+  "status": "모집중",
+  "season": "봄",
+  "seasonLabel": "2027년 봄",
+  "sortKey": 202703,
+  "regularPrice": "",
+  "salePrice": "309만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/229bQ",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68491/1.avif",
+      "webp": "trips/68491/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68491/2.avif",
+      "webp": "trips/68491/2.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/68491/7.avif",
+      "webp": "trips/68491/7.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/68491/8.avif",
+      "webp": "trips/68491/8.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68491",
+  "updatedAt": "2026-06-23"
+}

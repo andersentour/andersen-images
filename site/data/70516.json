@@ -1,0 +1,29 @@
+{
+  "id": "70516",
+  "title": "[2026.8] 프라임 가족미국 라이트 미서부 특가 499만원 (~6.19)",
+  "file": "6여",
+  "shortName": "프라임 가족미국 라이트 미서부",
+  "category": "가족여행",
+  "status": "모집종료",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202608,
+  "regularPrice": "",
+  "salePrice": "499만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1Hbrz",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70516/1.avif",
+      "webp": "trips/70516/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70516/2.avif",
+      "webp": "trips/70516/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70516",
+  "updatedAt": "2026-06-23"
+}

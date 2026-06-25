@@ -1,0 +1,8 @@
+name = "andersen-upload"
+main = "worker.js"
+compatibility_date = "2024-09-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "andersen-images"

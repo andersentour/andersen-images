@@ -1,0 +1,34 @@
+{
+  "id": "70495",
+  "title": "[2027.8] 꿈찾기 대학생 유럽패션여행 조기모집특가 339만원 (~6.25)",
+  "file": "7여",
+  "shortName": "꿈찾기 대학생 유럽패션여행",
+  "category": "대학생여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202708,
+  "regularPrice": "",
+  "salePrice": "339만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1URqh",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70495/1.avif",
+      "webp": "trips/70495/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70495/2.avif",
+      "webp": "trips/70495/2.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/70495/5.avif",
+      "webp": "trips/70495/5.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70495",
+  "updatedAt": "2026-06-23"
+}

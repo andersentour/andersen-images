@@ -1,0 +1,39 @@
+{
+  "id": "69272",
+  "title": "[2027.8] 청소년 꿈찾기 해외대학탐방 조기모집 특가 319만원 (~6.25)",
+  "file": "7여",
+  "shortName": "청소년 꿈찾기 해외대학탐방",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202708,
+  "regularPrice": "",
+  "salePrice": "319만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69272/1.avif",
+      "webp": "trips/69272/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69272/2.avif",
+      "webp": "trips/69272/2.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/69272/11.avif",
+      "webp": "trips/69272/11.webp"
+    },
+    {
+      "n": 16,
+      "avif": "trips/69272/16.avif",
+      "webp": "trips/69272/16.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69272",
+  "updatedAt": "2026-06-23"
+}

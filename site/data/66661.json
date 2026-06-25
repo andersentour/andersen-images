@@ -1,0 +1,44 @@
+{
+  "id": "66661",
+  "title": "[2026.4~6] 가족파리/로마 도장깨기 조기모집 특가 399만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "가족파리/로마 도장깨기",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "봄",
+  "seasonLabel": "2026년 봄",
+  "sortKey": 202604,
+  "regularPrice": "",
+  "salePrice": "399만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UVlr",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66661/1.avif",
+      "webp": "trips/66661/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66661/2.avif",
+      "webp": "trips/66661/2.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/66661/6.avif",
+      "webp": "trips/66661/6.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/66661/9.avif",
+      "webp": "trips/66661/9.webp"
+    },
+    {
+      "n": 12,
+      "avif": "trips/66661/12.avif",
+      "webp": "trips/66661/12.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66661",
+  "updatedAt": "2026-06-23"
+}

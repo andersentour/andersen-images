@@ -1,0 +1,64 @@
+{
+  "id": "66227",
+  "title": "[2026/2027] 익스플로러미국 30일간의 미국일주 959만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "익스플로러미국 30일간의 미국일주",
+  "category": "익스플로러여행",
+  "status": "모집중",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "959만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1Yqex",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66227/1.avif",
+      "webp": "trips/66227/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66227/2.avif",
+      "webp": "trips/66227/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/66227/3.avif",
+      "webp": "trips/66227/3.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/66227/6.avif",
+      "webp": "trips/66227/6.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/66227/9.avif",
+      "webp": "trips/66227/9.webp"
+    },
+    {
+      "n": 10,
+      "avif": "trips/66227/10.avif",
+      "webp": "trips/66227/10.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/66227/11.avif",
+      "webp": "trips/66227/11.webp"
+    },
+    {
+      "n": 12,
+      "avif": "trips/66227/12.avif",
+      "webp": "trips/66227/12.webp"
+    },
+    {
+      "n": 13,
+      "avif": "trips/66227/13.avif",
+      "webp": "trips/66227/13.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66227",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "66462",
+  "title": "[2026.7~8] 아이랑 키즈중국여행 상하이편 조기모집 특가 189만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "아이랑 키즈중국여행 상하이편",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "189만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1HbrO",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66462/1.avif",
+      "webp": "trips/66462/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66462/2.avif",
+      "webp": "trips/66462/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66462",
+  "updatedAt": "2026-06-23"
+}

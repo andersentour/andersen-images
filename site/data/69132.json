@@ -1,0 +1,39 @@
+{
+  "id": "69132",
+  "title": "[2027.9] 추석 아이랑 키즈 호주/뉴질랜드 여행 조기모집특가 339만원 (~6.25)",
+  "file": "7가",
+  "shortName": "추석 아이랑 키즈 호주/뉴질랜드 여행",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2027년 가을",
+  "sortKey": 202709,
+  "regularPrice": "",
+  "salePrice": "339만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/25jLY",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69132/1.avif",
+      "webp": "trips/69132/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69132/2.avif",
+      "webp": "trips/69132/2.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/69132/5.avif",
+      "webp": "trips/69132/5.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/69132/8.avif",
+      "webp": "trips/69132/8.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69132",
+  "updatedAt": "2026-06-23"
+}

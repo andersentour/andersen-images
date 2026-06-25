@@ -1,0 +1,44 @@
+{
+  "id": "68158",
+  "title": "[2027.2] 설연휴 가족 미국서부 도장깨기 조기모집 특가 319만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "설연휴 가족 미국서부 도장깨기",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "319만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8WP",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68158/1.avif",
+      "webp": "trips/68158/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68158/2.avif",
+      "webp": "trips/68158/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/68158/3.avif",
+      "webp": "trips/68158/3.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/68158/6.avif",
+      "webp": "trips/68158/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/68158/7.avif",
+      "webp": "trips/68158/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68158",
+  "updatedAt": "2026-06-23"
+}

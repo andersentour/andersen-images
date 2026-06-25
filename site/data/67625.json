@@ -1,0 +1,39 @@
+{
+  "id": "67625",
+  "title": "[2026.10] 프라임 가족 지중해크루즈여행 동부지중해 조기모집 특가 669만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "프라임 가족 지중해크루즈여행 동부지중해",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202610,
+  "regularPrice": "",
+  "salePrice": "669만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1RdFA",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67625/1.avif",
+      "webp": "trips/67625/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67625/2.avif",
+      "webp": "trips/67625/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/67625/3.avif",
+      "webp": "trips/67625/3.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/67625/7.avif",
+      "webp": "trips/67625/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67625",
+  "updatedAt": "2026-06-23"
+}

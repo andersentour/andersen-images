@@ -1,0 +1,39 @@
+{
+  "id": "65930",
+  "title": "[2027.8] 아이랑 키즈유럽 3개국 조기모집 특가 469만원 (~6.25)",
+  "file": "7여",
+  "shortName": "아이랑 키즈유럽 3개국",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202708,
+  "regularPrice": "",
+  "salePrice": "469만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UMa4",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/65930/1.avif",
+      "webp": "trips/65930/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/65930/2.avif",
+      "webp": "trips/65930/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/65930/3.avif",
+      "webp": "trips/65930/3.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/65930/9.avif",
+      "webp": "trips/65930/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/65930",
+  "updatedAt": "2026-06-23"
+}

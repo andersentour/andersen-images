@@ -1,0 +1,34 @@
+{
+  "id": "62611",
+  "title": "[2027.1~2] 꿈찾기 대학생 유럽미술여행 조기모집 특가 599만원→499만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "꿈찾기 대학생 유럽미술여행",
+  "category": "대학생여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "599만원",
+  "salePrice": "499만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8Wx",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/62611/1.avif",
+      "webp": "trips/62611/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/62611/2.avif",
+      "webp": "trips/62611/2.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/62611/7.avif",
+      "webp": "trips/62611/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/62611",
+  "updatedAt": "2026-06-23"
+}

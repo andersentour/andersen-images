@@ -1,0 +1,39 @@
+{
+  "id": "70491",
+  "title": "[2027.3] 유럽건축&디자인여행 런칭특가 299만원 (~6.19)",
+  "file": "7봄",
+  "shortName": "유럽건축&디자인여행",
+  "category": "자기계발여행",
+  "status": "모집종료",
+  "season": "봄",
+  "seasonLabel": "2027년 봄",
+  "sortKey": 202703,
+  "regularPrice": "",
+  "salePrice": "299만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/229bQ",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70491/1.avif",
+      "webp": "trips/70491/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70491/2.avif",
+      "webp": "trips/70491/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/70491/3.avif",
+      "webp": "trips/70491/3.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/70491/7.avif",
+      "webp": "trips/70491/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70491",
+  "updatedAt": "2026-06-23"
+}

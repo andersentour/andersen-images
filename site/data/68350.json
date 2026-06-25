@@ -1,0 +1,29 @@
+{
+  "id": "68350",
+  "title": "[2026.7~8] 청소년 영국리더 1기 659만원 (~6.25)",
+  "file": "6여",
+  "shortName": "청소년 영국리더 1기",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "659만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1FySU",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68350/1.avif",
+      "webp": "trips/68350/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68350/2.avif",
+      "webp": "trips/68350/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68350",
+  "updatedAt": "2026-06-23"
+}

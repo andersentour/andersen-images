@@ -1,0 +1,39 @@
+{
+  "id": "67624",
+  "title": "[2026.10] 가족 유럽크루즈여행 튀르키예 조기모집 특가 569만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "가족 유럽크루즈여행 튀르키예",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202610,
+  "regularPrice": "",
+  "salePrice": "569만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1RdFA",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67624/1.avif",
+      "webp": "trips/67624/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67624/2.avif",
+      "webp": "trips/67624/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/67624/3.avif",
+      "webp": "trips/67624/3.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/67624/7.avif",
+      "webp": "trips/67624/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67624",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "65510",
+  "title": "[2027.2] 아이랑 키즈영국일주 조기모집 특가 469만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "아이랑 키즈영국일주",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "469만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/65510/1.avif",
+      "webp": "trips/65510/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/65510/2.avif",
+      "webp": "trips/65510/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/65510/3.avif",
+      "webp": "trips/65510/3.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/65510/8.avif",
+      "webp": "trips/65510/8.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/65510",
+  "updatedAt": "2026-06-23"
+}

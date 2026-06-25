@@ -1,0 +1,39 @@
+{
+  "id": "69335",
+  "title": "[2027.8] 꿈찾기 여대생 이탈리아일주 조기모집 특가 419만원 (~6.25)",
+  "file": "7여",
+  "shortName": "꿈찾기 여대생 이탈리아일주",
+  "category": "대학생여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202708,
+  "regularPrice": "",
+  "salePrice": "419만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1URqh",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69335/1.avif",
+      "webp": "trips/69335/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69335/2.avif",
+      "webp": "trips/69335/2.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/69335/6.avif",
+      "webp": "trips/69335/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/69335/7.avif",
+      "webp": "trips/69335/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69335",
+  "updatedAt": "2026-06-23"
+}

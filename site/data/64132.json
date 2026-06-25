@@ -1,0 +1,54 @@
+{
+  "id": "64132",
+  "title": "[2026.9~12] 매달출발 가족유럽여행 229만원 (~6.25)",
+  "file": "6가",
+  "shortName": "매달출발 가족유럽여행",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202609,
+  "regularPrice": "",
+  "salePrice": "229만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1Rwnw",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/64132/1.avif",
+      "webp": "trips/64132/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/64132/2.avif",
+      "webp": "trips/64132/2.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/64132/4.avif",
+      "webp": "trips/64132/4.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/64132/5.avif",
+      "webp": "trips/64132/5.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/64132/6.avif",
+      "webp": "trips/64132/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/64132/7.avif",
+      "webp": "trips/64132/7.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/64132/9.avif",
+      "webp": "trips/64132/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/64132",
+  "updatedAt": "2026-06-23"
+}

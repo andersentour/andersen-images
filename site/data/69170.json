@@ -1,0 +1,39 @@
+{
+  "id": "69170",
+  "title": "[2027.9] 추석 가족이탈리아남부여행 조기모집특가 349만원 (~6.25)",
+  "file": "7가",
+  "shortName": "추석 가족이탈리아남부여행",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2027년 가을",
+  "sortKey": 202709,
+  "regularPrice": "",
+  "salePrice": "349만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/25jL3",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69170/1.avif",
+      "webp": "trips/69170/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69170/2.avif",
+      "webp": "trips/69170/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/69170/3.avif",
+      "webp": "trips/69170/3.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/69170/6.avif",
+      "webp": "trips/69170/6.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69170",
+  "updatedAt": "2026-06-23"
+}

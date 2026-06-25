@@ -1,0 +1,49 @@
+{
+  "id": "66249",
+  "title": "[2027.1] 프라임 가족남미여행 조기모집 특가 1559만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "프라임 가족남미여행",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "1559만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8WP",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66249/1.avif",
+      "webp": "trips/66249/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66249/2.avif",
+      "webp": "trips/66249/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/66249/3.avif",
+      "webp": "trips/66249/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/66249/4.avif",
+      "webp": "trips/66249/4.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/66249/5.avif",
+      "webp": "trips/66249/5.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/66249/8.avif",
+      "webp": "trips/66249/8.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66249",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "69964",
+  "title": "[2027.7~8] 중학생 꿈찾기 미국/캐나다 캠프 조기모집특가 419만원 (~6.19)",
+  "file": "7여",
+  "shortName": "중학생 꿈찾기 미국/캐나다 캠프",
+  "category": "청소년여행",
+  "status": "모집종료",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202707,
+  "regularPrice": "",
+  "salePrice": "419만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69964/1.avif",
+      "webp": "trips/69964/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69964/2.avif",
+      "webp": "trips/69964/2.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/69964/7.avif",
+      "webp": "trips/69964/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69964",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "65534",
+  "title": "[2027.2] 유럽미술관도장깨기 3탄 조기모집 특가 379만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "유럽미술관도장깨기 3탄",
+  "category": "자기계발여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "379만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1NyVX",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/65534/1.avif",
+      "webp": "trips/65534/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/65534/2.avif",
+      "webp": "trips/65534/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/65534",
+  "updatedAt": "2026-06-23"
+}

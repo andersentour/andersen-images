@@ -1,0 +1,29 @@
+{
+  "id": "69979",
+  "title": "[2026년 2학기] 청소년 K리더 2박3일 조기모집특가 42만원 (~6.20)",
+  "file": "국내",
+  "shortName": "청소년 K리더 2박3일",
+  "category": "국내여행",
+  "status": "모집종료",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "42만원",
+  "deadline": "6.2",
+  "applyUrl": "https://m.site.naver.com/22MaQ",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69979/1.avif",
+      "webp": "trips/69979/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69979/2.avif",
+      "webp": "trips/69979/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69979",
+  "updatedAt": "2026-06-23"
+}

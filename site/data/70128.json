@@ -1,0 +1,29 @@
+{
+  "id": "70128",
+  "title": "[2026.10] 가을시즌 아이랑 경주 키즈역사여행 35만원 (~6.20)",
+  "file": "국내",
+  "shortName": "가을시즌 아이랑 경주 키즈역사여행",
+  "category": "국내여행",
+  "status": "모집종료",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202610,
+  "regularPrice": "",
+  "salePrice": "35만원",
+  "deadline": "6.2",
+  "applyUrl": "https://m.site.naver.com/2920y",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70128/1.avif",
+      "webp": "trips/70128/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70128/2.avif",
+      "webp": "trips/70128/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70128",
+  "updatedAt": "2026-06-23"
+}

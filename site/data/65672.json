@@ -1,0 +1,49 @@
+{
+  "id": "65672",
+  "title": "[2027.8] 청소년 유럽 과학 / 미술 / 문학 조기모집특가 479만원 (~6.25)",
+  "file": "7여",
+  "shortName": "청소년 유럽 과학 / 미술 / 문학",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202708,
+  "regularPrice": "",
+  "salePrice": "479만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/65672/1.avif",
+      "webp": "trips/65672/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/65672/2.avif",
+      "webp": "trips/65672/2.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/65672/6.avif",
+      "webp": "trips/65672/6.webp"
+    },
+    {
+      "n": 12,
+      "avif": "trips/65672/12.avif",
+      "webp": "trips/65672/12.webp"
+    },
+    {
+      "n": 13,
+      "avif": "trips/65672/13.avif",
+      "webp": "trips/65672/13.webp"
+    },
+    {
+      "n": 14,
+      "avif": "trips/65672/14.avif",
+      "webp": "trips/65672/14.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/65672",
+  "updatedAt": "2026-06-23"
+}

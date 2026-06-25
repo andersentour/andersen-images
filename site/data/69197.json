@@ -1,0 +1,39 @@
+{
+  "id": "69197",
+  "title": "[2027.9] 추석 유럽뮤지엄치유여행 339만원 (~6.25)",
+  "file": "7가",
+  "shortName": "추석 유럽뮤지엄치유여행",
+  "category": "자기계발여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2027년 가을",
+  "sortKey": 202709,
+  "regularPrice": "",
+  "salePrice": "339만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/25jMI",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69197/1.avif",
+      "webp": "trips/69197/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69197/2.avif",
+      "webp": "trips/69197/2.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/69197/5.avif",
+      "webp": "trips/69197/5.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/69197/7.avif",
+      "webp": "trips/69197/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69197",
+  "updatedAt": "2026-06-23"
+}

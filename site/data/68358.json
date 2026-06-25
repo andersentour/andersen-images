@@ -1,0 +1,29 @@
+{
+  "id": "68358",
+  "title": "[2026.8] 청소년유럽미술기행 조기모집 589만원 (~6.25)",
+  "file": "6여",
+  "shortName": "청소년유럽미술기행",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202608,
+  "regularPrice": "",
+  "salePrice": "589만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1FySU",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68358/1.avif",
+      "webp": "trips/68358/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68358/2.avif",
+      "webp": "trips/68358/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68358",
+  "updatedAt": "2026-06-23"
+}

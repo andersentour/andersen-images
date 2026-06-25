@@ -1,0 +1,39 @@
+{
+  "id": "66883",
+  "title": "[2027.7~8] 청소년 유럽리더 조기모집 특가 409만원 (~6.25)",
+  "file": "7여",
+  "shortName": "청소년 유럽리더",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202707,
+  "regularPrice": "",
+  "salePrice": "409만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66883/1.avif",
+      "webp": "trips/66883/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66883/2.avif",
+      "webp": "trips/66883/2.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/66883/6.avif",
+      "webp": "trips/66883/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/66883/7.avif",
+      "webp": "trips/66883/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66883",
+  "updatedAt": "2026-06-23"
+}

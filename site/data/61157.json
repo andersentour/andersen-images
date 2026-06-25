@@ -1,0 +1,29 @@
+{
+  "id": "61157",
+  "title": "[2026.7~8] 가족유럽여행 런던&파리 409만원 (~6.25)",
+  "file": "6여",
+  "shortName": "가족유럽여행 런던&파리",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "409만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1Hbrz",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/61157/1.avif",
+      "webp": "trips/61157/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/61157/2.avif",
+      "webp": "trips/61157/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/61157",
+  "updatedAt": "2026-06-23"
+}

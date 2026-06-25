@@ -1,0 +1,29 @@
+{
+  "id": "70371",
+  "title": "[2027.1] 청소년 대만인문학여행 런칭특가 199만원 (~6.19)",
+  "file": "아시아",
+  "shortName": "청소년 대만인문학여행",
+  "category": "아시아여행",
+  "status": "모집종료",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "199만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1N8UX",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70371/1.avif",
+      "webp": "trips/70371/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70371/2.avif",
+      "webp": "trips/70371/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70371",
+  "updatedAt": "2026-06-23"
+}

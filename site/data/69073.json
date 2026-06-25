@@ -1,0 +1,44 @@
+{
+  "id": "69073",
+  "title": "[2027.2] 1318 자녀와 커넥트 영어기행 조기모집특가 419만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "1318 자녀와 커넥트 영어기행",
+  "category": "1318 자녀와 함께",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "419만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/21VAe",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69073/1.avif",
+      "webp": "trips/69073/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69073/2.avif",
+      "webp": "trips/69073/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/69073/3.avif",
+      "webp": "trips/69073/3.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/69073/9.avif",
+      "webp": "trips/69073/9.webp"
+    },
+    {
+      "n": 10,
+      "avif": "trips/69073/10.avif",
+      "webp": "trips/69073/10.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69073",
+  "updatedAt": "2026-06-23"
+}

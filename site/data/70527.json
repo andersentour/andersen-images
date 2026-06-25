@@ -1,0 +1,39 @@
+{
+  "id": "70527",
+  "title": "[2027.1] 가족유럽 남프랑스&이탈리아 런칭특가 299만원 (~6.19)",
+  "file": "6겨",
+  "shortName": "가족유럽 남프랑스&이탈리아",
+  "category": "가족여행",
+  "status": "모집종료",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "299만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1N8WP",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70527/1.avif",
+      "webp": "trips/70527/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70527/2.avif",
+      "webp": "trips/70527/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/70527/3.avif",
+      "webp": "trips/70527/3.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/70527/9.avif",
+      "webp": "trips/70527/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70527",
+  "updatedAt": "2026-06-23"
+}

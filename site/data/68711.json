@@ -1,0 +1,29 @@
+{
+  "id": "68711",
+  "title": "[2026년 여름방학] 청소년 대전과학탐방 선착순 모집 11만원",
+  "file": "국내",
+  "shortName": "청소년 대전과학탐방",
+  "category": "국내여행",
+  "status": "모집중",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "11만원",
+  "deadline": "",
+  "applyUrl": "https://m.site.naver.com/22Km7",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68711/1.avif",
+      "webp": "trips/68711/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68711/2.avif",
+      "webp": "trips/68711/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68711",
+  "updatedAt": "2026-06-23"
+}

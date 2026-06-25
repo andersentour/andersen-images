@@ -1,0 +1,39 @@
+{
+  "id": "67340",
+  "title": "[2027.2] 아이랑 키즈 유럽크루즈여행 조기모집 특가 499만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "아이랑 키즈 유럽크루즈여행",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "499만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67340/1.avif",
+      "webp": "trips/67340/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67340/2.avif",
+      "webp": "trips/67340/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/67340/3.avif",
+      "webp": "trips/67340/3.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/67340/7.avif",
+      "webp": "trips/67340/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67340",
+  "updatedAt": "2026-06-23"
+}

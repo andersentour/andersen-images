@@ -1,0 +1,29 @@
+{
+  "id": "70574",
+  "title": "[2026.9] 청소년 목포신안 아일랜드 트레킹 35만원->26.5만원 선착순 모집",
+  "file": "국내",
+  "shortName": "청소년 목포신안 아일랜드 트레킹",
+  "category": "국내여행",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202609,
+  "regularPrice": "35만원",
+  "salePrice": "26.5만원",
+  "deadline": "",
+  "applyUrl": "https://m.site.naver.com/22MaQ",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70574/1.avif",
+      "webp": "trips/70574/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70574/2.avif",
+      "webp": "trips/70574/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70574",
+  "updatedAt": "2026-06-23"
+}

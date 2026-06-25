@@ -1,0 +1,29 @@
+{
+  "id": "66557",
+  "title": "[2026.7] 20대 자유여행 프리스타일 일본 조기모집 특가 139만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "20대 자유여행 프리스타일 일본",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "139만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1In77",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66557/1.avif",
+      "webp": "trips/66557/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66557/2.avif",
+      "webp": "trips/66557/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66557",
+  "updatedAt": "2026-06-23"
+}

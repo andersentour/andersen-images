@@ -1,0 +1,29 @@
+{
+  "id": "70517",
+  "title": "[2026.7] 프라임 아이랑 키즈 런던&파리 라이트 특가 399만원 (~6.19)",
+  "file": "6여",
+  "shortName": "프라임 아이랑 키즈 런던&파리 라이트",
+  "category": "키즈여행",
+  "status": "모집종료",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "399만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1HbrO",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70517/1.avif",
+      "webp": "trips/70517/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70517/2.avif",
+      "webp": "trips/70517/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70517",
+  "updatedAt": "2026-06-23"
+}

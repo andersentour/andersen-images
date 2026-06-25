@@ -1,0 +1,39 @@
+{
+  "id": "70109",
+  "title": "[2027.1~2] 유럽미술관도장깨기 라이트 런칭특가 309만원 (~6.19)",
+  "file": "6겨",
+  "shortName": "유럽미술관도장깨기 라이트",
+  "category": "자기계발여행",
+  "status": "모집종료",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "309만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1NyVX",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70109/1.avif",
+      "webp": "trips/70109/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70109/2.avif",
+      "webp": "trips/70109/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/70109/3.avif",
+      "webp": "trips/70109/3.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/70109/7.avif",
+      "webp": "trips/70109/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70109",
+  "updatedAt": "2026-06-23"
+}

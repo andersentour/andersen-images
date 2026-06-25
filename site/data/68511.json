@@ -1,0 +1,39 @@
+{
+  "id": "68511",
+  "title": "[2027.5] 가정의달 프라임 가족유럽여행 조기모집 특가 449만원 (~6.25)",
+  "file": "7봄",
+  "shortName": "[2027.5] 가정의달 프라임 가족유럽여행 조기모집 특가 449만원 (~6.25)",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "봄",
+  "seasonLabel": "2027년 봄",
+  "sortKey": 202705,
+  "regularPrice": "",
+  "salePrice": "449만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/22cmj",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68511/1.avif",
+      "webp": "trips/68511/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68511/2.avif",
+      "webp": "trips/68511/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/68511/3.avif",
+      "webp": "trips/68511/3.webp"
+    },
+    {
+      "n": 12,
+      "avif": "trips/68511/12.avif",
+      "webp": "trips/68511/12.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68511",
+  "updatedAt": "2026-06-23"
+}

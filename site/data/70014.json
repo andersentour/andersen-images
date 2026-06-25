@@ -1,0 +1,29 @@
+{
+  "id": "70014",
+  "title": "[26년 9~12월] 서울문학산책 8만원 (국내여행 바우처 사용가능)",
+  "file": "국내",
+  "shortName": "서울문학산책",
+  "category": "국내여행",
+  "status": "모집중",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "8만원",
+  "deadline": "",
+  "applyUrl": "https://m.site.naver.com/28OKB",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70014/1.avif",
+      "webp": "trips/70014/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70014/2.avif",
+      "webp": "trips/70014/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70014",
+  "updatedAt": "2026-06-23"
+}

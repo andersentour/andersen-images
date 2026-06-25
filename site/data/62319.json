@@ -1,0 +1,29 @@
+{
+  "id": "62319",
+  "title": "[2027.1] 청소년 유럽과학기행 조기모집 특가 599만원→509만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "청소년 유럽과학기행",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "599만원",
+  "salePrice": "509만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8UX",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/62319/1.avif",
+      "webp": "trips/62319/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/62319/2.avif",
+      "webp": "trips/62319/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/62319",
+  "updatedAt": "2026-06-23"
+}

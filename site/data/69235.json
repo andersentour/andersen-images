@@ -1,0 +1,29 @@
+{
+  "id": "69235",
+  "title": "[2027.7~8] 청소년 경제경영 일본여행 조기모집특가 209만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "청소년 경제경영 일본여행",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202707,
+  "regularPrice": "",
+  "salePrice": "209만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69235/1.avif",
+      "webp": "trips/69235/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69235/2.avif",
+      "webp": "trips/69235/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69235",
+  "updatedAt": "2026-06-23"
+}

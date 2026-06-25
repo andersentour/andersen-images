@@ -1,0 +1,44 @@
+{
+  "id": "70006",
+  "title": "[2027.2] 아이랑 키즈미국여행 하와이편 조기모집특가 409만원 (~6.19)",
+  "file": "6겨",
+  "shortName": "아이랑 키즈미국여행 하와이편",
+  "category": "키즈여행",
+  "status": "모집종료",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "409만원",
+  "deadline": "6.19",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/70006/1.avif",
+      "webp": "trips/70006/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/70006/2.avif",
+      "webp": "trips/70006/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/70006/3.avif",
+      "webp": "trips/70006/3.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/70006/8.avif",
+      "webp": "trips/70006/8.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/70006/9.avif",
+      "webp": "trips/70006/9.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/70006",
+  "updatedAt": "2026-06-23"
+}

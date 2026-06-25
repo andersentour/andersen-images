@@ -1,0 +1,29 @@
+{
+  "id": "67350",
+  "title": "[2026.8] 꿈찾기 여대생 일본/중국여행 조기모집 특가 139만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "꿈찾기 여대생 일본/중국여행",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202608,
+  "regularPrice": "",
+  "salePrice": "139만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1In77",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67350/1.avif",
+      "webp": "trips/67350/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67350/2.avif",
+      "webp": "trips/67350/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67350",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "65689",
+  "title": "[2027.1~2] 프라임 가족유럽여행 조기모집 특가 할인 519만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "프라임 가족유럽여행",
+  "category": "가족여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202701,
+  "regularPrice": "",
+  "salePrice": "519만원",
+  "deadline": "6.25",
+  "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfIisQtTm6bV8POXGPKwDp5ir25zdipzgjsPwOmXMy-675MRg/viewform?usp=send_form",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/65689/1.avif",
+      "webp": "trips/65689/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/65689/2.avif",
+      "webp": "trips/65689/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/65689/3.avif",
+      "webp": "trips/65689/3.webp"
+    },
+    {
+      "n": 12,
+      "avif": "trips/65689/12.avif",
+      "webp": "trips/65689/12.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/65689",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "69148",
+  "title": "[2026.7] 아이랑 키즈서울역사여행 런칭특가 39만원 (~6.20)",
+  "file": "국내",
+  "shortName": "아이랑 키즈서울역사여행",
+  "category": "국내여행",
+  "status": "모집종료",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202607,
+  "regularPrice": "",
+  "salePrice": "39만원",
+  "deadline": "6.2",
+  "applyUrl": "https://m.site.naver.com/25omh",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69148/1.avif",
+      "webp": "trips/69148/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69148/2.avif",
+      "webp": "trips/69148/2.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69148",
+  "updatedAt": "2026-06-23"
+}

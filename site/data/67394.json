@@ -1,0 +1,34 @@
+{
+  "id": "67394",
+  "title": "[2027.2] 청소년 유럽크루즈여행 조기모집 특가 589만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "청소년 유럽크루즈여행",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "589만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8UX",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67394/1.avif",
+      "webp": "trips/67394/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67394/2.avif",
+      "webp": "trips/67394/2.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/67394/5.avif",
+      "webp": "trips/67394/5.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67394",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "67994",
+  "title": "[2027.2] 설연휴 서양미술기행 조기모집 특가 339만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "설연휴 서양미술기행",
+  "category": "자기계발여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "339만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1NyVX",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67994/1.avif",
+      "webp": "trips/67994/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67994/2.avif",
+      "webp": "trips/67994/2.webp"
+    },
+    {
+      "n": 8,
+      "avif": "trips/67994/8.avif",
+      "webp": "trips/67994/8.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/67994/9.avif",
+      "webp": "trips/67994/9.webp"
+    },
+    {
+      "n": 10,
+      "avif": "trips/67994/10.avif",
+      "webp": "trips/67994/10.webp"
+    },
+    {
+      "n": 13,
+      "avif": "trips/67994/13.avif",
+      "webp": "trips/67994/13.webp"
+    },
+    {
+      "n": 14,
+      "avif": "trips/67994/14.avif",
+      "webp": "trips/67994/14.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67994",
+  "updatedAt": "2026-06-23"
+}

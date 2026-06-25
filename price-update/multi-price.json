@@ -1,0 +1,1075 @@
+{
+  "61138": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "719만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "529만원"
+      }
+    ]
+  },
+  "61139": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "759만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "559만원"
+      }
+    ]
+  },
+  "62619": {
+    "file": "6겨",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "899만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "689만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "389만원"
+      }
+    ]
+  },
+  "63634": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "789만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "589만원"
+      }
+    ]
+  },
+  "63742": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "789만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "589만원"
+      }
+    ]
+  },
+  "63883": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "789만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "589만원"
+      }
+    ]
+  },
+  "64048": {
+    "file": "6가",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "469만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "799만원"
+      },
+      {
+        "label": "2코스 할인가",
+        "current": "569만원"
+      }
+    ]
+  },
+  "64050": {
+    "file": "6가",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "할인가(가족 4코스 공통)",
+        "current": "309만원"
+      },
+      {
+        "label": "기타가격·확인",
+        "current": "319만원"
+      },
+      {
+        "label": "기타가격·확인",
+        "current": "329만원"
+      }
+    ]
+  },
+  "64052": {
+    "file": "6가",
+    "prices": [
+      {
+        "label": "정가",
+        "current": "599만원"
+      },
+      {
+        "label": "할인가(메인)",
+        "current": "539만원"
+      },
+      {
+        "label": "할인가(영국코스)",
+        "current": "559만원"
+      }
+    ]
+  },
+  "64115": {
+    "file": "6가",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "499만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "409만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "799만원"
+      },
+      {
+        "label": "2코스 할인가",
+        "current": "609만원"
+      }
+    ]
+  },
+  "64134": {
+    "file": "6가",
+    "collision": true,
+    "note": "599만원이 단일정가+2코스할인 이중사용→위치기반 처리(값치환 금지)",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "499만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "799만원"
+      },
+      {
+        "label": "2코스 할인가(=599,충돌)",
+        "current": "599만원"
+      }
+    ]
+  },
+  "64783": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "699만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "549만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "300만원"
+      }
+    ]
+  },
+  "65673": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "569만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "399만원"
+      }
+    ]
+  },
+  "65689": {
+    "file": "6겨",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "519만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "799만원"
+      },
+      {
+        "label": "2코스 할인가",
+        "current": "719만원"
+      }
+    ]
+  },
+  "65690": {
+    "file": "6겨",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "509만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "999만원"
+      },
+      {
+        "label": "2코스 할인가",
+        "current": "809만원"
+      }
+    ]
+  },
+  "65693": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "519만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "369만원"
+      }
+    ]
+  },
+  "65694": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "519만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "369만원"
+      }
+    ]
+  },
+  "65851": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "559만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "409만원"
+      }
+    ]
+  },
+  "66139": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "669만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "469만원"
+      }
+    ]
+  },
+  "66247": {
+    "file": "6겨",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "499만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "429만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "799만원"
+      },
+      {
+        "label": "2코스 할인가",
+        "current": "629만원"
+      }
+    ]
+  },
+  "66253": {
+    "file": "6겨",
+    "prices": [
+      {
+        "label": "1개코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "1개코스 할인가",
+        "current": "519만원"
+      },
+      {
+        "label": "2개코스 정가",
+        "current": "999만원"
+      },
+      {
+        "label": "2개코스 할인가",
+        "current": "819만원"
+      }
+    ]
+  },
+  "66362": {
+    "file": "6겨",
+    "prices": [
+      {
+        "label": "단일코스 정가",
+        "current": "499만원"
+      },
+      {
+        "label": "단일코스 할인가",
+        "current": "459만원"
+      },
+      {
+        "label": "2코스 정가",
+        "current": "998만원"
+      },
+      {
+        "label": "2코스 할인가",
+        "current": "758만원"
+      }
+    ]
+  },
+  "67107": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "469만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "419만원"
+      }
+    ]
+  },
+  "67625": {
+    "file": "크루즈",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "350만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "320만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "300만원"
+      }
+    ]
+  },
+  "67693": {
+    "file": "크루즈",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "350만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "320만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "300만원"
+      }
+    ]
+  },
+  "67984": {
+    "file": "6겨",
+    "prices": [
+      {
+        "label": "1개코스(A) 정가",
+        "current": "1299만원"
+      },
+      {
+        "label": "1개코스(A) 할인가",
+        "current": "709만원"
+      },
+      {
+        "label": "2개코스(A+B) 정가",
+        "current": "1899만원"
+      },
+      {
+        "label": "2개코스(A+B) 할인가",
+        "current": "1009만원"
+      }
+    ]
+  },
+  "68371": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "999만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "869만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "569만원"
+      }
+    ]
+  },
+  "68514": {
+    "file": "7봄",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "449만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "350만원"
+      },
+      {
+        "label": "가격5·확인",
+        "current": "309만원"
+      }
+    ]
+  },
+  "68628": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "999만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "729만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "429만원"
+      }
+    ]
+  },
+  "68910": {
+    "file": "아시아",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "299만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "259만원"
+      }
+    ]
+  },
+  "68917": {
+    "file": "아시아",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "409만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "299만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "209만원"
+      }
+    ]
+  },
+  "68923": {
+    "file": "6가",
+    "prices": [
+      {
+        "label": "1주코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "1주코스 할인가",
+        "current": "519만원"
+      },
+      {
+        "label": "2주코스 정가",
+        "current": "799만원"
+      },
+      {
+        "label": "2주코스 할인가",
+        "current": "719만원"
+      }
+    ]
+  },
+  "68946": {
+    "file": "아시아",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "399만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "309만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "299만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "209만원"
+      }
+    ]
+  },
+  "68952": {
+    "file": "7봄",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "619만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "419만원"
+      }
+    ]
+  },
+  "69026": {
+    "file": "6겨",
+    "confirm": true,
+    "note": "다코스 표(8가격) 라벨 검수필요",
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "899만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "729만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "699만원"
+      },
+      {
+        "label": "가격5·확인",
+        "current": "629만원"
+      },
+      {
+        "label": "가격6·확인",
+        "current": "529만원"
+      },
+      {
+        "label": "가격7·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격8·확인",
+        "current": "329만원"
+      }
+    ]
+  },
+  "69131": {
+    "file": "7가",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "479만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "379만원"
+      }
+    ]
+  },
+  "69132": {
+    "file": "7가",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "999만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "539만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "339만원"
+      }
+    ]
+  },
+  "69169": {
+    "file": "7가",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "639만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "439만원"
+      }
+    ]
+  },
+  "69179": {
+    "file": "7가",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "649만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "449만원"
+      }
+    ]
+  },
+  "69262": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "429만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "329만원"
+      }
+    ]
+  },
+  "69271": {
+    "file": "아시아",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "309만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "299만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "209만원"
+      }
+    ]
+  },
+  "69428": {
+    "file": "6겨",
+    "confirm": true,
+    "note": "다코스 표(7가격) 라벨 검수필요",
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "1299만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "929만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "699만원"
+      },
+      {
+        "label": "가격5·확인",
+        "current": "629만원"
+      },
+      {
+        "label": "가격6·확인",
+        "current": "529만원"
+      },
+      {
+        "label": "가격7·확인",
+        "current": "370만원"
+      }
+    ]
+  },
+  "69634": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "999만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "719만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "519만원"
+      }
+    ]
+  },
+  "69635": {
+    "file": "6가",
+    "prices": [
+      {
+        "label": "1주코스 정가",
+        "current": "599만원"
+      },
+      {
+        "label": "1주코스 할인가",
+        "current": "419만원"
+      },
+      {
+        "label": "2주코스 정가",
+        "current": "999만원"
+      },
+      {
+        "label": "2주코스 할인가",
+        "current": "619만원"
+      }
+    ]
+  },
+  "69636": {
+    "file": "7봄",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "999만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "619만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "419만원"
+      }
+    ]
+  },
+  "69962": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "1099만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "699만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "419만원"
+      }
+    ]
+  },
+  "69964": {
+    "file": "7여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "1099만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "699만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "419만원"
+      }
+    ]
+  },
+  "70492": {
+    "file": "7봄",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "799만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "509만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "309만원"
+      }
+    ]
+  },
+  "70514": {
+    "file": "6여",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "699만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "609만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격4·확인",
+        "current": "409만원"
+      }
+    ]
+  },
+  "70519": {
+    "file": "6겨",
+    "confirm": true,
+    "prices": [
+      {
+        "label": "가격1·확인",
+        "current": "599만원"
+      },
+      {
+        "label": "가격2·확인",
+        "current": "499만원"
+      },
+      {
+        "label": "가격3·확인",
+        "current": "399만원"
+      }
+    ]
+  },
+  "_comment": "다가격 상품 override. 단일가는 v3 할인가로 자동 1줄. collision=true: 같은 값이 정가/할인 이중사용→위치기반 별도처리. confirm=true: 값은 맞으나 라벨 확정/검수 필요(복잡표)."
+}

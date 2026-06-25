@@ -1,0 +1,44 @@
+{
+  "id": "67693",
+  "title": "[2027.2] 가족 유럽크루즈여행 스페인&포르투갈 조기모집 특가 489만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "가족 유럽크루즈여행 스페인&포르투갈",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "489만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8WP",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67693/1.avif",
+      "webp": "trips/67693/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67693/2.avif",
+      "webp": "trips/67693/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/67693/3.avif",
+      "webp": "trips/67693/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/67693/4.avif",
+      "webp": "trips/67693/4.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/67693/7.avif",
+      "webp": "trips/67693/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67693",
+  "updatedAt": "2026-06-23"
+}

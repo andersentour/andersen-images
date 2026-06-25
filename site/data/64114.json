@@ -1,0 +1,54 @@
+{
+  "id": "64114",
+  "title": "[2026.9] 추석 원위크 유럽패키지 조기모집 특가 439만원 (~6.25)",
+  "file": "6가",
+  "shortName": "추석 원위크 유럽패키지",
+  "category": "원위크자유/패키지",
+  "status": "모집중",
+  "season": "가을",
+  "seasonLabel": "2026년 가을",
+  "sortKey": 202609,
+  "regularPrice": "",
+  "salePrice": "439만원",
+  "deadline": "6.25",
+  "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScWpBzFtPNQkFSRXCa2B6TObEHcUCar-5KQVJZv7XCeQ1VEqw/viewform",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/64114/1.avif",
+      "webp": "trips/64114/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/64114/2.avif",
+      "webp": "trips/64114/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/64114/3.avif",
+      "webp": "trips/64114/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/64114/4.avif",
+      "webp": "trips/64114/4.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/64114/5.avif",
+      "webp": "trips/64114/5.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/64114/6.avif",
+      "webp": "trips/64114/6.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/64114/7.avif",
+      "webp": "trips/64114/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/64114",
+  "updatedAt": "2026-06-23"
+}

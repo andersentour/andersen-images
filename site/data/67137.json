@@ -1,0 +1,44 @@
+{
+  "id": "67137",
+  "title": "[2027.7] 고등학생 국제외교 미국캠프 조기모집 특가 329만원 (~6.25)",
+  "file": "7여",
+  "shortName": "고등학생 국제외교 미국캠프",
+  "category": "청소년여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2027년 여름",
+  "sortKey": 202707,
+  "regularPrice": "",
+  "salePrice": "329만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1UtAE",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/67137/1.avif",
+      "webp": "trips/67137/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/67137/2.avif",
+      "webp": "trips/67137/2.webp"
+    },
+    {
+      "n": 5,
+      "avif": "trips/67137/5.avif",
+      "webp": "trips/67137/5.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/67137/11.avif",
+      "webp": "trips/67137/11.webp"
+    },
+    {
+      "n": 15,
+      "avif": "trips/67137/15.avif",
+      "webp": "trips/67137/15.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/67137",
+  "updatedAt": "2026-06-23"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "69638",
+  "title": "[2027.5] 가정의달 가족 유럽크루즈 조기모집특가 519만원 (~6.25)",
+  "file": "크루즈",
+  "shortName": "[2027.5] 가정의달 가족 유럽크루즈 조기모집특가 519만원 (~6.25)",
+  "category": "크루즈여행",
+  "status": "모집중",
+  "season": "봄",
+  "seasonLabel": "2027년 봄",
+  "sortKey": 202705,
+  "regularPrice": "",
+  "salePrice": "519만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/22cmj",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/69638/1.avif",
+      "webp": "trips/69638/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/69638/2.avif",
+      "webp": "trips/69638/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/69638/3.avif",
+      "webp": "trips/69638/3.webp"
+    },
+    {
+      "n": 4,
+      "avif": "trips/69638/4.avif",
+      "webp": "trips/69638/4.webp"
+    },
+    {
+      "n": 7,
+      "avif": "trips/69638/7.avif",
+      "webp": "trips/69638/7.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/69638",
+  "updatedAt": "2026-06-23"
+}

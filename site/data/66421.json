@@ -1,0 +1,34 @@
+{
+  "id": "66421",
+  "title": "[2026.8] 프라임 가족일본여행 조기모집 269만원 (~6.25)",
+  "file": "아시아",
+  "shortName": "프라임 가족일본여행",
+  "category": "아시아여행",
+  "status": "모집중",
+  "season": "여름",
+  "seasonLabel": "2026년 여름",
+  "sortKey": 202608,
+  "regularPrice": "",
+  "salePrice": "269만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1Hbrz",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66421/1.avif",
+      "webp": "trips/66421/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66421/2.avif",
+      "webp": "trips/66421/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/66421/3.avif",
+      "webp": "trips/66421/3.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66421",
+  "updatedAt": "2026-06-23"
+}

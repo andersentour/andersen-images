@@ -1,0 +1,64 @@
+{
+  "id": "68010",
+  "title": "[2027.2] 설연휴 아이랑 키즈유럽여행 조기모집 특가 379만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "설연휴 아이랑 키즈유럽여행",
+  "category": "키즈여행",
+  "status": "모집중",
+  "season": "겨울",
+  "seasonLabel": "2027년 겨울",
+  "sortKey": 202702,
+  "regularPrice": "",
+  "salePrice": "379만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1N8VT",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/68010/1.avif",
+      "webp": "trips/68010/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/68010/2.avif",
+      "webp": "trips/68010/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/68010/3.avif",
+      "webp": "trips/68010/3.webp"
+    },
+    {
+      "n": 10,
+      "avif": "trips/68010/10.avif",
+      "webp": "trips/68010/10.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/68010/11.avif",
+      "webp": "trips/68010/11.webp"
+    },
+    {
+      "n": 13,
+      "avif": "trips/68010/13.avif",
+      "webp": "trips/68010/13.webp"
+    },
+    {
+      "n": 14,
+      "avif": "trips/68010/14.avif",
+      "webp": "trips/68010/14.webp"
+    },
+    {
+      "n": 16,
+      "avif": "trips/68010/16.avif",
+      "webp": "trips/68010/16.webp"
+    },
+    {
+      "n": 17,
+      "avif": "trips/68010/17.avif",
+      "webp": "trips/68010/17.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/68010",
+  "updatedAt": "2026-06-23"
+}

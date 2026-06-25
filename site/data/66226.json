@@ -1,0 +1,69 @@
+{
+  "id": "66226",
+  "title": "[2026/2027] 익스플로러유럽 30일간의 유럽일주 599만원 (~6.25)",
+  "file": "6겨",
+  "shortName": "익스플로러유럽 30일간의 유럽일주",
+  "category": "익스플로러여행",
+  "status": "모집중",
+  "season": null,
+  "seasonLabel": null,
+  "sortKey": 999999,
+  "regularPrice": "",
+  "salePrice": "599만원",
+  "deadline": "6.25",
+  "applyUrl": "https://m.site.naver.com/1Yqex",
+  "images": [
+    {
+      "n": 1,
+      "avif": "trips/66226/1.avif",
+      "webp": "trips/66226/1.webp"
+    },
+    {
+      "n": 2,
+      "avif": "trips/66226/2.avif",
+      "webp": "trips/66226/2.webp"
+    },
+    {
+      "n": 3,
+      "avif": "trips/66226/3.avif",
+      "webp": "trips/66226/3.webp"
+    },
+    {
+      "n": 6,
+      "avif": "trips/66226/6.avif",
+      "webp": "trips/66226/6.webp"
+    },
+    {
+      "n": 9,
+      "avif": "trips/66226/9.avif",
+      "webp": "trips/66226/9.webp"
+    },
+    {
+      "n": 10,
+      "avif": "trips/66226/10.avif",
+      "webp": "trips/66226/10.webp"
+    },
+    {
+      "n": 11,
+      "avif": "trips/66226/11.avif",
+      "webp": "trips/66226/11.webp"
+    },
+    {
+      "n": 12,
+      "avif": "trips/66226/12.avif",
+      "webp": "trips/66226/12.webp"
+    },
+    {
+      "n": 13,
+      "avif": "trips/66226/13.avif",
+      "webp": "trips/66226/13.webp"
+    },
+    {
+      "n": 14,
+      "avif": "trips/66226/14.avif",
+      "webp": "trips/66226/14.webp"
+    }
+  ],
+  "naverUrl": "https://cafe.naver.com/europilote/66226",
+  "updatedAt": "2026-06-23"
+}
